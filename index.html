@@ -1,2 +1,145 @@
 # paeblo-kiddo
 PÆBLŒ KIDDO Forex Education
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PÆBLŒ KIDDO | Forex Academy</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080808;color:#eee;
+ font-family:Arial,sans-serif;line-height:1.7
+}
+header{
+ padding:25px 20px;text-align:center;
+ border-bottom:1px solid #b99542
+}
+.logo{color:#d9b45b;font-size:27px;font-weight:bold}
+nav a{color:#ddd;margin:8px;text-decoration:none}
+.hero{
+ padding:70px 20px;text-align:center;
+ background:linear-gradient(145deg,#151515,#050505)
+}
+h1{font-size:38px;color:#d9b45b;line-height:1.2}
+.gold{color:#d9b45b}
+.btn{
+ display:inline-block;background:#d9b45b;color:#080808;
+ padding:12px 20px;border-radius:5px;
+ text-decoration:none;font-weight:bold;margin-top:15px
+}
+section{padding:35px 20px;max-width:850px;margin:auto}
+.card{
+ background:#151515;border:1px solid #292929;
+ padding:20px;border-radius:10px;margin:15px 0
+}
+input,button{
+ padding:12px;width:100%;margin:8px 0;
+ border-radius:5px;border:1px solid #555
+}
+button{background:#d9b45b;font-weight:bold}
+footer{text-align:center;padding:30px;color:#aaa}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">PÆBLŒ KIDDO</div>
+<p>LEARN • ANALYZE • DISCIPLINE • GROW</p>
+<nav>
+<a href="#lessons">Lessons</a>
+<a href="#calculator">Calculator</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<div class="hero">
+<p class="gold">WELCOME TO YOUR TRADING JOURNEY</p>
+<h1>Master Your Mind.<br>Understand The Market.</h1>
+<p>Learn Forex step by step. Build discipline.
+Trade with knowledge, not emotions.</p>
+<a class="btn" href="#lessons">START LEARNING</a>
+</div>
+
+<section id="lessons">
+<h2 class="gold">Forex Education</h2>
+
+<div class="card">
+<h3>01. What Is Forex?</h3>
+<p>Understand currency pairs, pips, spreads,
+leverage and how the Forex market works.</p>
+</div>
+
+<div class="card">
+<h3>02. Market Structure</h3>
+<p>Learn trends, support, resistance and
+price action fundamentals.</p>
+</div>
+
+<div class="card">
+<h3>03. London Session</h3>
+<p>Understand the London trading session,
+market volatility and trading preparation.</p>
+</div>
+
+<div class="card">
+<h3>04. Risk Management</h3>
+<p>Learn position sizing, stop losses,
+risk-to-reward and capital protection.</p>
+</div>
+
+<div class="card">
+<h3>05. Trading Psychology</h3>
+<p>Develop patience, discipline and
+emotional control.</p>
+</div>
+</section>
+
+<section id="calculator">
+<h2 class="gold">Risk Calculator</h2>
+<div class="card">
+<p>Account balance ($)</p>
+<input id="balance" type="number" value="100">
+<p>Risk percentage (%)</p>
+<input id="risk" type="number" value="1">
+<button onclick="calculate()">Calculate Risk</button>
+<h3 id="result">Your risk will appear here.</h3>
+</div>
+</section>
+
+<script>
+function calculate(){
+let b=Number(document.getElementById('balance').value);
+let r=Number(document.getElementById('risk').value);
+if(b<=0||r<=0||r>100){
+document.getElementById('result').innerText="Enter valid values.";
+return;
+}
+document.getElementById('result').innerText=
+"Risk amount: $"+(b*r/100).toFixed(2);
+}
+</script>
+
+<section id="about">
+<h2 class="gold">About PÆBLŒ KIDDO</h2>
+<p>A growing Forex education brand dedicated to
+helping beginners understand trading, risk
+management, discipline and financial knowledge.</p>
+<p>Our mission: Learn first. Protect capital.
+Build consistency.</p>
+</section>
+
+<footer>
+<p class="gold">PÆBLŒ KIDDO</p>
+<p>Education • Discipline • Growth</p>
+<p>Forex trading involves substantial risk.
+Educational content only, not financial advice.</p>
+</footer>
+
+</body>
+  </html>
+                         
